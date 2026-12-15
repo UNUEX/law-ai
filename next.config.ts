@@ -1,7 +1,8 @@
-import type { NextConfig } from "next";
+import type { NextConfig } from 'next'
 
 const nextConfig: NextConfig = {
-  /* config options here */
-};
+  // OpenRouter API calls go through our own /api routes
+  // so no need to expose keys to the client
+}
 
-export default nextConfig;
+export default nextConfig
